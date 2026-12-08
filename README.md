@@ -1,4 +1,4 @@
-# Distributed Matrix Multiplication Using MPI in C
+# Distributed Matrix Multiplication Using MPI in C-  KUKIL NATH-  230710007028
 
 A distributed-memory implementation of matrix multiplication ($C_{M \times N} = A_{M \times K} \times B_{K \times N}$) built in C with **Open MPI**. It uses **row-wise domain decomposition**, prints a **live per-rank execution trail**, audits parallel results against a sequential baseline, exports metrics to **CSV**, and generates **scaling charts** in Python.
 
